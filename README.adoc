@@ -38,7 +38,7 @@ link:https://creativecommons.org/chooser/[CC License Chooser]:
 
 [quote]
 ____
-link:https://github.com/AsciiReq["AsciiReq"] © 2026 by link:https://github.com/alxroyer[alxroyer] is licensed under link:https://creativecommons.org/licenses/by/4.0/[CC BY 4.0].
+link:https://github.com/AsciiReq[AsciiReq] © 2026 by link:https://github.com/alxroyer[alxroyer] is licensed under link:https://creativecommons.org/licenses/by/4.0/[CC BY 4.0].
 ____
 
 The title links to the work and the creator name to the creator profile,
