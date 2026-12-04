@@ -1,0 +1,78 @@
+= AsciiReq licenses
+
+This repository holds the license texts applied to the
+link:https://github.com/AsciiReq[AsciiReq] projects.
+
+AsciiReq projects are dual-licensed, because they contain two kinds of
+artifacts:
+
+[cols="2,2,2,1", options="header"]
+|===
+| Artifacts | License | License file | SPDX identifier
+
+a| Specification documents (`.adoc` files, e.g. the AsciiReq specification)
+a| link:https://creativecommons.org/licenses/by/4.0/[CC BY 4.0]
+a| link:LICENSES/CC-BY-4.0.txt[CC-BY-4.0.txt]
+| `CC-BY-4.0`
+
+a| Code and scripts (e.g. the publish scripts)
+a| link:https://opensource.org/license/mit[MIT]
+a| link:LICENSES/MIT.txt[MIT.txt]
+| `MIT`
+|===
+
+Creative Commons licenses are not recommended for software, so the scripts
+are licensed under MIT; the specification documents, which are prose, are
+licensed under CC BY 4.0.
+
+The license files are stored in the `LICENSES/` directory and named by their
+SPDX identifier (`MIT.txt`, `CC-BY-4.0.txt`), following the
+link:https://reuse.software/[REUSE.software] convention, so that license
+tooling can detect them automatically.
+
+== Attribution marking
+
+Plain-text notice, exactly as given by
+link:https://creativecommons.org/chooser/[CC License Chooser]:
+
+[quote]
+____
+AsciiReq © 2026 by alxroyer is licensed under Creative Commons Attribution 4.0 International. To view a copy of this license, visit https://creativecommons.org/licenses/by/4.0/
+____
+
+Same content improved for AsciiDoc:
+
+[quote]
+____
+link:https://github.com/AsciiReq[AsciiReq] © 2026
+by link:https://github.com/alxroyer[alxroyer]
+is licensed under link:https://creativecommons.org/licenses/by/4.0/[CC BY 4.0].
+____
+
+Same in HTML:
+
+[source,html]
+----
+<p xmlns:cc="http://creativecommons.org/ns#" xmlns:dct="http://purl.org/dc/terms/">
+<a property="dct:title" rel="cc:attributionURL" href="https://github.com/AsciiReq">AsciiReq</a>
+© 2026 by <a rel="cc:attributionURL dct:creator" property="cc:attributionName" href="https://github.com/alxroyer">alxroyer</a>
+is licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>
+</p>
+----
+
+Note the two roles: `LICENSES/CC-BY-4.0.txt` is the full legal code (the
+license itself, kept here so it is self-contained and verifiable by tools
+such as SPDX/REUSE), while the notice above is the marking applied to each
+licensed work. CC BY 4.0 §3(a)(1) is satisfied by the notice plus the URI
+("include the text of, or the URI or hyperlink to, this Public License"),
+so the full legal code does not need to be duplicated into every work -
+but keeping it in this repository is recommended so the terms are readable
+offline and detectable by tooling.
+
+== Using these licenses in an AsciiReq project
+
+* Copy `LICENSES/CC-BY-4.0.txt` into projects containing specification
+  documents, and reference it from their README.
+* Copy `LICENSES/MIT.txt` (MIT) into projects containing code or scripts, and set
+  `"license": "MIT"` in their `package.json` when applicable.
+* Add the matching `SPDX-License-Identifier` to each file.
