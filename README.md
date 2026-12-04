@@ -9,7 +9,7 @@ artifacts:
 | Artifacts | License | License file | SPDX identifier |
 |---|---|---|---|
 | Specification documents (`.adoc` files, e.g. the AsciiReq specification) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [`LICENSE-CC-BY-4.0.txt`](LICENSE-CC-BY-4.0.txt) | `CC-BY-4.0` |
-| Code and scripts (e.g. the publish scripts) | [MIT](https://opensource.org/license/mit) | [`LICENSE`](LICENSE) | `MIT` |
+| Code and scripts (e.g. the publish scripts) | [MIT](https://opensource.org/license/mit) | [`LICENSE-MIT.txt`](LICENSE-MIT.txt) | `MIT` |
 
 Creative Commons licenses are not recommended for software, so the scripts
 are licensed under MIT; the specification documents, which are prose, are
@@ -38,6 +38,6 @@ is licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4
 
 - Copy `LICENSE-CC-BY-4.0.txt` into projects containing specification
   documents, and reference it from their README.
-- Copy `LICENSE` (MIT) into projects containing code or scripts, and set
+- Copy `LICENSE-MIT.txt` (MIT) into projects containing code or scripts, and set
   `"license": "MIT"` in their `package.json` when applicable.
 - Add the matching `SPDX-License-Identifier` to each file.
