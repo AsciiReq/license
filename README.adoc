@@ -1,5 +1,4 @@
 = AsciiReq licenses
-:toc:
 
 This repository holds the license texts applied to the
 link:https://github.com/AsciiReq[AsciiReq] projects.
