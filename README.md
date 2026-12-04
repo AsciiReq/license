@@ -24,6 +24,19 @@ The following marking was generated with the
 >
 > Work: <https://github.com/AsciiReq> — Creator profile: <https://github.com/alxroyer>
 
+Plain-text notice, exactly as given by the chooser:
+
+> AsciiReq © 2026 by alxroyer is licensed under Creative Commons Attribution 4.0 International. To view a copy of this license, visit https://creativecommons.org/licenses/by/4.0/
+
+Note the two roles: `LICENSE-CC-BY-4.0.txt` is the full legal code (the
+license itself, kept here so it is self-contained and verifiable by tools
+such as SPDX/REUSE), while the notice above is the marking applied to each
+licensed work. CC BY 4.0 §3(a)(1) is satisfied by the notice plus the URI
+("include the text of, or the URI or hyperlink to, this Public License"),
+so the full legal code does not need to be duplicated into every work —
+but keeping it in this repository is recommended so the terms are readable
+offline and detectable by tooling.
+
 HTML snippet to mark a work with CC BY 4.0:
 
 ```html
