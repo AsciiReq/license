@@ -38,12 +38,17 @@ link:https://creativecommons.org/chooser/[CC License Chooser]:
 
 [quote]
 ____
-link:https://github.com/AsciiReq[AsciiReq] © 2026 by link:https://github.com/alxroyer[alxroyer] is licensed under link:https://creativecommons.org/licenses/by/4.0/[CC BY 4.0] link:https://creativecommons.org/licenses/by/4.0/[image:https://licensebuttons.net/l/by/4.0/88x31.png[CC BY 4.0 badge]].
+link:https://github.com/AsciiReq[AsciiReq] © 2026 by link:https://github.com/alxroyer[alxroyer] is licensed under link:https://creativecommons.org/licenses/by/4.0/[CC BY 4.0] link:https://creativecommons.org/licenses/by/4.0/[image:https://creativecommons.org/wp-content/themes/vocabulary-theme/vocabulary/svg/cc/license_badges/small/by.svg[CC BY 4.0 badge]].
 ____
 
 The title links to the work and the creator name to the creator profile,
 mirroring the HTML output of the CC License Chooser (see the snippet below).
-The CC BY badge is linked to the license deed. Per CC guidance, icons
+The badge is the official 80x15 SVG served by creativecommons.org itself
+(`license_badges/small/by.svg`, the badge used across the CC site; the
+individual circle icons are also available in the CC presskit as
+link:https://mirrors.creativecommons.org/presskit/icons/cc.svg[cc.svg] and
+link:https://mirrors.creativecommons.org/presskit/icons/by.svg[by.svg]).
+The badge is linked to the license deed. Per CC guidance, icons
 accompany the text and link — they never replace them.
 For plain-text copies, use the plain-text notice below instead, which carries
 the license URL explicitly.
