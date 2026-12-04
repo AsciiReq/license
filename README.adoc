@@ -38,10 +38,13 @@ link:https://creativecommons.org/chooser/[CC License Chooser]:
 
 [quote]
 ____
-**"AsciiReq"** © 2026 by link:https://github.com/alxroyer[alxroyer] is licensed under link:https://creativecommons.org/licenses/by/4.0/[CC BY 4.0].
-
-Work: link:https://github.com/AsciiReq[https://github.com/AsciiReq] — Creator profile: link:https://github.com/alxroyer[https://github.com/alxroyer]
+link:https://github.com/AsciiReq["AsciiReq"] © 2026 by link:https://github.com/alxroyer[alxroyer] is licensed under link:https://creativecommons.org/licenses/by/4.0/[CC BY 4.0].
 ____
+
+The title links to the work and the creator name to the creator profile,
+mirroring the HTML output of the CC License Chooser (see the snippet below).
+For plain-text copies, use the plain-text notice below instead, which carries
+the license URL explicitly.
 
 Plain-text notice, exactly as given by the chooser:
 
